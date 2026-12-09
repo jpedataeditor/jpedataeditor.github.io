@@ -8,4 +8,4 @@ Add each skill as its own file (or subfolder) here, with a short description of 
 
 | File | Purpose |
 |---|---|
-| [FactChecker.md](FactChecker.md) | Basic factual sanity checks on a paper PDF: geography, institutions, time period, history, summary statistics. |
+| [FactChecker.md](FactChecker.md) | Sanity check of a paper PDF by a well-informed general-interest reader: lists statements that sound off, verified against outside sources. |
