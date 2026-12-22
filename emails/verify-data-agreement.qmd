@@ -9,12 +9,19 @@ format:
       bottom: 30mm
       left: 28mm
       right: 28mm
+# Blanks below are filled per paper by JPE.jl's `nda(paperID)`, which renders
+# this file with --metadata-file. Defaults keep the public page unchanged.
+nda-date: "______________________"
+nda-party: "______________________"
+nda-paper: "______________________"
+nda-recipient-date: ""
+nda-party-name: ""
 ---
 
-**Date:**______________________  
-**Disclosing party:** ______________________  
+**Date:** {{< meta nda-date >}}  
+**Disclosing party:** {{< meta nda-party >}}  
 **Recipient:** Florian Oswald, Data Editor, *Journal of Political Economy*  
-**Re paper:**  ______________________
+**Re paper:** {{< meta nda-paper >}}
 
 The Disclosing Party has agreed to share with the Recipient the identity of one or more data providers used in the above-referenced paper (the **"Disclosed Information"**), solely to allow the Recipient to verify that such data sources exist and are plausible, in connection with the Recipient's role as data editor. The Disclosing Party has requested, as a condition of this disclosure, that the Recipient treat this information as confidential.
 
@@ -36,8 +43,8 @@ In consideration of the Disclosing Party sharing the Disclosed Information, the 
 | **Recipient** *(undertaking party)* | **Disclosing party** *(acknowledgment only)* |
 | &nbsp; | &nbsp; |
 | &nbsp; | &nbsp; |
-| Florian Oswald | Name: |
+| Florian Oswald | Name: {{< meta nda-party-name >}} |
 | Data Editor, *Journal of Political Economy* | &nbsp; |
-| Date: | Date: |
+| Date: {{< meta nda-recipient-date >}} | Date: |
 
 *The Disclosing Party signs only to acknowledge receipt of this undertaking, not to assume any obligation.*
